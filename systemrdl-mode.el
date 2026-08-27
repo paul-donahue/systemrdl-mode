@@ -1,3 +1,5 @@
+;; -*- lexical-binding: nil; -*-
+
 ;;; systemrdl-mode.el --- sample major mode for editing SystemRDL.
 
 ;; Copyright (C) 2019, by Paul Donahue
